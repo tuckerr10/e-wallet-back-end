@@ -1,0 +1,4 @@
+*.exe
+.env
+*.json
+.DS_Store
